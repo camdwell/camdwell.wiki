@@ -12,7 +12,7 @@ Needs macOS 14 or later on Apple silicon.
 
 ## Linux
 
-For Debian 13 or Ubuntu 24.04 on 64-bit Intel/AMD. Download `camdwell-<version>-linux-x86_64.tar.gz`. The newest Linux build is in the [0.4.3 release](https://github.com/camdwell/camdwell/releases/tag/v0.4.3); release 0.4.4 is for the Mac only. Then:
+For Debian 13 or Ubuntu 24.04 on 64-bit Intel/AMD. Download `camdwell-<version>-linux-x86_64.tar.gz`. It is on the [latest release](https://github.com/camdwell/camdwell/releases/latest). The Linux server is at version 0.4.3 (release 0.4.4 changed only the Mac app), so the file is named `camdwell-0.4.3-linux-x86_64.tar.gz`. Then:
 
 ```sh
 tar xzf camdwell-*-linux-x86_64.tar.gz
