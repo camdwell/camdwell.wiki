@@ -12,6 +12,7 @@ Camdwell finds the cameras on your network and shows them all on one screen. It 
 |---|---|
 | Put Camdwell on a Mac, a Linux machine or Proxmox | [[Installing]] |
 | Get my cameras to show | [[Adding cameras]] |
+| Set up my cameras for a good picture (frame rate, GOP, bit rate) | [[Camera settings]] |
 | Watch, record and look back | [[Watching and recording]] |
 | Watch when I am not at home | [[Away from home]] |
 | Fix something that does not work | [[Troubleshooting]] |

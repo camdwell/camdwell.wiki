@@ -19,7 +19,11 @@ Some cameras serve only two to four viewers at once, counting every app and reco
 
 ## A tile takes a long time to show
 
-Turn off the camera's "smart" encoding (Hikvision H.264+/H.265+, Uniview U-Code). These modes send key pictures rarely, and video cannot start until one arrives.
+Turn off the camera's "smart" encoding (Hikvision H.264+/H.265+, Uniview U-Code). These modes send key pictures rarely, and video cannot start until one arrives. Then set the I-frame interval equal to the frame rate; see [[Camera settings]].
+
+## The picture breaks into blocks or stutters
+
+Blocks when something moves mean the bit rate limit is too low. Stutter usually means a weak network link (often Wi-Fi) or a frame rate the camera cannot hold. See [[Camera settings]].
 
 ## No sound
 

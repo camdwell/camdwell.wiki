@@ -2,6 +2,7 @@
 
 - [[Installing]]
 - [[Adding cameras]]
+- [[Camera settings]]
 - [[Watching and recording]]
 - [[Away from home]]
 - [[Troubleshooting]]

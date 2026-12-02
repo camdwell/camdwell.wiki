@@ -20,6 +20,8 @@ Many cameras need something switched on in their own settings first:
 - some makes need a separate ONVIF user created;
 - the camera should send H.264 or H.265 video. "Smart" encoding modes (Hikvision H.264+/H.265+, Uniview U-Code) can make a camera slow to start; try turning them off if a tile takes long to show.
 
+See [[Camera settings]] for frame rate, I-frame interval, bit rate and the rest.
+
 ## Walls
 
 Put cameras on named walls (Home, Shop, Yard…) and switch between them. Let Camdwell fit every camera on the screen, or choose how many sit side by side.
