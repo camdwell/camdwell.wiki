@@ -76,6 +76,8 @@ Busy scenes (trees in wind, traffic, rain at night) need more; a quiet passage n
 
 With VBR on a quiet scene the real figure is often half that. Camdwell deletes the oldest video first and always leaves some of the disk free, so a small disk just means fewer days.
 
+The [[Disk calculator]] page has ready-made tables for this.
+
 ## H.264 or H.265
 
 H.265 needs about half the bit rate for the same picture. H.264 plays on everything. A sensible mix: H.265 on the main stream if all your viewing devices are recent, H.264 on the second stream. If a tile stays black in a web browser but works in the Mac or iPhone app, switch that stream to H.264.
