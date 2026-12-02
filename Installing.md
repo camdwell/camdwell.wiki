@@ -1,0 +1,68 @@
+# Installing
+
+Downloads are on the [releases page](https://github.com/camdwell/camdwell/releases).
+
+## Mac
+
+1. Download the disk image (`.dmg`) from the releases page.
+2. Open it and drag Camdwell to Applications.
+3. The first time it runs, macOS asks to let it find devices on your local network. Choose **Allow**; without it Camdwell cannot see your cameras.
+
+Needs macOS 14 or later on Apple silicon.
+
+## Linux
+
+For Debian 13 or Ubuntu 24.04 on 64-bit Intel/AMD. Download `camdwell-<version>-linux-x86_64.tar.gz` from the releases page, then:
+
+```sh
+tar xzf camdwell-*-linux-x86_64.tar.gz
+cd camdwell-*-linux-x86_64
+sudo sh install.sh
+```
+
+The installer also installs FFmpeg, which Camdwell uses to notice movement. Everything else works without it.
+
+Open `http://<that machine>:8719` in a browser and choose a password.
+
+Camdwell runs as its own service account (`camdwell`), keeps its files in `/var/lib/camdwell`, and starts at boot. Useful commands:
+
+```sh
+systemctl status camdwell        # is it running?
+journalctl -u camdwell -e        # what it last said
+sudo systemctl restart camdwell
+```
+
+### Recording to another disk
+
+The service may only write to its own folder until you allow more. Mount the disk, then:
+
+```sh
+sudo systemctl edit camdwell
+```
+
+and add:
+
+```ini
+[Service]
+ReadWritePaths=/mnt/your-disk
+```
+
+Restart the service and choose the folder under Settings in the web page.
+
+## Proxmox
+
+Run this in the Proxmox VE host's shell:
+
+```sh
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/camdwell/camdwell/main/proxmox/ct/camdwell.sh)"
+```
+
+It creates a small Debian 13 container (2 cores, 2 GB memory, 8 GB disk) with Camdwell running in it, and prints the address to open.
+
+The script uses the Proxmox VE community-scripts build engine but lives in the Camdwell repository; Camdwell is not listed on the community-scripts site. As with any script you run as root, [read it first](https://github.com/camdwell/camdwell/blob/main/proxmox/ct/camdwell.sh).
+
+## iPhone and iPad
+
+The app is in beta testing and waiting for App Store review. See [camdwell.com](https://camdwell.com) for how to get it. It is free for up to four cameras; Camdwell Plus is a single purchase that shows as many as you have.
+
+Next: [[Adding cameras]]

@@ -1,1 +1,39 @@
-Welcome to the camdwell wiki!
+# Camdwell
+
+Camdwell finds the cameras on your network and shows them all on one screen. It records them, lets you look back through the day, and moves the cameras that can move. Your video stays on your own disk: there is no account and no cloud.
+
+**Status: under development.** It works on the author's cameras (Hikvision, Uniview and generic ONVIF models). Expect rough edges, and please [report what does not work](https://github.com/camdwell/camdwell/issues).
+
+![The Camdwell camera wall in a browser](https://raw.githubusercontent.com/camdwell/camdwell/main/docs/wall.jpg)
+
+## Start here
+
+| I want to… | Page |
+|---|---|
+| Put Camdwell on a Mac, a Linux machine or Proxmox | [[Installing]] |
+| Get my cameras to show | [[Adding cameras]] |
+| Watch, record and look back | [[Watching and recording]] |
+| Watch when I am not at home | [[Away from home]] |
+| Fix something that does not work | [[Troubleshooting]] |
+| Build it myself | [[Building from source]] |
+
+## Which Camdwell is for me?
+
+| | Mac app | Linux server | iPhone and iPad app |
+|---|---|---|---|
+| For | A Mac that is on when you want to watch | A small always-on machine or a Proxmox container | Watching from your phone or tablet |
+| You use it through | The app | A web page, from any device on your network | The app |
+| Records | Yes | Yes | No (it plays what a server or recorder kept) |
+| Needs | macOS 14 or later, Apple silicon | Debian 13 or Ubuntu 24.04, 64-bit Intel/AMD | A recent iPhone or iPad |
+
+They work alone or together. A common setup is the Linux server recording at home, with the phone app watching through it.
+
+## Privacy
+
+Camdwell talks to your cameras and to nothing else. It sends no usage data. Remote viewing is off unless you turn it on. See the [privacy page](https://camdwell.com/privacy.html).
+
+## Links
+
+- Website: [camdwell.com](https://camdwell.com)
+- Downloads: [releases](https://github.com/camdwell/camdwell/releases)
+- Questions and problems: [issues](https://github.com/camdwell/camdwell/issues) or support@camdwell.com
