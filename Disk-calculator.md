@@ -2,6 +2,8 @@
 
 How much disk your cameras need comes down to one number: the **bit rate** each camera sends. Everything else is multiplication.
 
+**Want it worked out for you? Use the [interactive calculator](https://camdwell.com/calculator.html).** It runs in your browser and sends nothing anywhere. The tables below are for doing it by hand.
+
 ## The sum
 
 One megabit a second, kept for a whole day, is **10.8 GB**. So:
