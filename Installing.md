@@ -12,7 +12,7 @@ Needs macOS 14 or later on Apple silicon.
 
 ## Linux
 
-For Debian 13 or Ubuntu 24.04 on 64-bit Intel/AMD. Download `camdwell-<version>-linux-x86_64.tar.gz` from the releases page, then:
+For Debian 13 or Ubuntu 24.04 on 64-bit Intel/AMD. Download `camdwell-<version>-linux-x86_64.tar.gz`. The newest Linux build is in the [0.4.3 release](https://github.com/camdwell/camdwell/releases/tag/v0.4.3); release 0.4.4 is for the Mac only. Then:
 
 ```sh
 tar xzf camdwell-*-linux-x86_64.tar.gz
@@ -63,6 +63,15 @@ The script uses the Proxmox VE community-scripts build engine but lives in the C
 
 ## iPhone and iPad
 
-The app is in beta testing and waiting for App Store review. See [camdwell.com](https://camdwell.com) for how to get it. It is free for up to four cameras; Camdwell Plus is a single purchase that shows as many as you have.
+The app is in public beta through Apple's TestFlight; its App Store version is waiting for Apple's review.
+
+1. Install Apple's [TestFlight](https://apps.apple.com/app/testflight/id899247664) app from the App Store.
+2. On the iPhone or iPad, open **[testflight.apple.com/join/R3EPhBHa](https://testflight.apple.com/join/R3EPhBHa)**, or point its camera at this code:
+
+   [[https://raw.githubusercontent.com/camdwell/camdwell/main/docs/testflight-qr.png|width=160px|alt=QR code for the Camdwell TestFlight beta]]
+
+3. Tap **Accept**, then **Install**.
+
+Needs iOS or iPadOS 17 or later. It is free for up to four cameras; Camdwell Plus is a single purchase that shows as many as you have. The first time it runs, allow it to find devices on your local network.
 
 Next: [[Adding cameras]]

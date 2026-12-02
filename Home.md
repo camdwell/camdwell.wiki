@@ -26,7 +26,7 @@ Camdwell finds the cameras on your network and shows them all on one screen. It 
 | For | A Mac that is on when you want to watch | A small always-on machine or a Proxmox container | Watching from your phone or tablet |
 | You use it through | The app | A web page, from any device on your network | The app |
 | Records | Yes | Yes | No (it plays what a server or recorder kept) |
-| Needs | macOS 14 or later, Apple silicon | Debian 13 or Ubuntu 24.04, 64-bit Intel/AMD | A recent iPhone or iPad |
+| Needs | macOS 14 or later, Apple silicon | Debian 13 or Ubuntu 24.04, 64-bit Intel/AMD | iOS or iPadOS 17 or later |
 
 They work alone or together. A common setup is the Linux server recording at home, with the phone app watching through it.
 
@@ -38,4 +38,5 @@ Camdwell talks to your cameras and to nothing else. It sends no usage data. Remo
 
 - Website: [camdwell.com](https://camdwell.com)
 - Downloads: [releases](https://github.com/camdwell/camdwell/releases)
+- iPhone and iPad beta: [testflight.apple.com/join/R3EPhBHa](https://testflight.apple.com/join/R3EPhBHa)
 - Questions and problems: [issues](https://github.com/camdwell/camdwell/issues) or support@camdwell.com
