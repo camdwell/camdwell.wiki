@@ -4,9 +4,22 @@
 
 Every camera on one screen, straight from the camera with no re-encoding. Click or tap a tile for the large view, with sound from cameras that send it (G.711 and AAC).
 
+## From one camera to the next
+
+With a camera open large, move to the one before or after it on the wall: swipe left or right on iPhone and iPad, or press the left and right arrow keys in the Mac app and on the web page (both also have two small arrow buttons). Past the last camera comes the first. In the Mac app the timeline's ten-second steps take Shift while a camera is open.
+
+## HD and SD
+
+Where a camera has a full-quality stream (HD) and a lighter one (SD), the large view has buttons to choose between them, for the live picture and for recordings. A line beside the camera's name says what is playing: the stream, the size of its picture and how much data it uses, for example **HD · 2560×1440 · 5.8 Mbit/s**.
+
+- The choice is kept from one camera to the next.
+- Until you first choose, the web page and cameras that come through a server show SD, and cameras a device reaches itself show HD.
+- A stream that does not arrive gives way to the other, and the view says so. A recorder that keeps no SD footage plays its HD footage.
+- On the Linux server, HD for a live camera is one more connection to that camera for as long as someone watches it.
+
 ## Turn and zoom
 
-Cameras that can move show controls in the large view, with their saved positions.
+Cameras that can move show controls in the large view, with their saved positions. A camera on a Hikvision recorder's coax input can be turned through the recorder: open it large in the web page and press **Add turn and zoom…** (the recorder's login must be saved first).
 
 ## Recording
 
