@@ -18,6 +18,25 @@ The server's cameras appear on walls named **Remote**, with live video, sound, l
 
 If Cloudflare Access stands in front of the address, make a service token for the app and paste it on the same screen.
 
+### Tell the server about the tunnel
+
+Through a tunnel or a proxy, every visitor seems to come from the proxy's address, so five wrong passwords from anyone would make everyone wait. Tell the server the proxy's address, and each visitor is counted alone:
+
+```sh
+sudo systemctl edit camdwell
+```
+
+Add (with your proxy's address; `127.0.0.1` if it runs on the same machine):
+
+```ini
+[Service]
+Environment=CAMDWELL_TRUSTED_PROXIES=192.168.1.20
+```
+
+Then `sudo systemctl restart camdwell`. The proxy must add `X-Forwarded-For`. A Cloudflare tunnel does; nginx does with `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`. Name only a proxy you run: the server believes what it says about who is asking.
+
+A browser where you have signed in with the owner's password is remembered (the apps from their next version). If strangers are guessing passwords, it still gets in quickly. Changing the password forgets every remembered device.
+
 ### Keep it safe
 
 - Choose a long password for the server; it is the only thing between the internet and your cameras.
