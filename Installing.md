@@ -8,11 +8,13 @@ Downloads are on the [releases page](https://github.com/camdwell/camdwell/releas
 2. Open it and drag Camdwell to Applications.
 3. The first time it runs, macOS asks to let it find devices on your local network. Choose **Allow**; without it Camdwell cannot see your cameras.
 
+The file is named `Camdwell-<version>.dmg`; for this release it is `Camdwell-0.5.12.dmg`.
+
 Needs macOS 14 or later on Apple silicon.
 
 ## Linux
 
-For Debian 13 or Ubuntu 24.04 on 64-bit Intel/AMD. Download `camdwell-<version>-linux-x86_64.tar.gz`. It is on the [latest release](https://github.com/camdwell/camdwell/releases/latest). The Linux server is at version 0.4.3 (release 0.4.4 changed only the Mac app), so the file is named `camdwell-0.4.3-linux-x86_64.tar.gz`. Then:
+For Debian 13 or Ubuntu 24.04 on 64-bit Intel/AMD. Download `camdwell-<version>-linux-x86_64.tar.gz`. It is on the [latest release](https://github.com/camdwell/camdwell/releases/latest). The Linux server has its own version number (0.5.2 in release 0.5.12), so the file is named `camdwell-0.5.2-linux-x86_64.tar.gz`. Then:
 
 ```sh
 tar xzf camdwell-*-linux-x86_64.tar.gz
@@ -21,6 +23,8 @@ sudo sh install.sh
 ```
 
 The installer also installs FFmpeg, which Camdwell uses to notice movement. Everything else works without it.
+
+To upgrade, run the installer again over the older version. It keeps your settings.
 
 Open `http://<that machine>:8719` in a browser and choose a password.
 
@@ -44,10 +48,14 @@ and add:
 
 ```ini
 [Service]
-ReadWritePaths=/mnt/your-disk
+ReadWritePaths=-/mnt/your-disk
 ```
 
-Restart the service and choose the folder under Settings in the web page.
+The `-` lets the service start even when the disk is not connected. Restart the service and choose the folder under Settings in the web page. A disk that is mounted only after Camdwell has started needs the service restarted.
+
+### Going back to an older version
+
+An older server reads `settings.json` but drops what it does not know the next time it saves: the full-quality folder and cameras, the rules and their secret addresses, and the snapshot limits. Keep a copy of `settings.json` before you go back. Full-quality recordings are ordinary MP4 files and stay where they are.
 
 ## Proxmox
 
@@ -57,7 +65,7 @@ Run this in the Proxmox VE host's shell:
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/camdwell/camdwell/main/proxmox/ct/camdwell.sh)"
 ```
 
-It creates a small Debian 13 container (2 cores, 2 GB memory, 8 GB disk) with Camdwell running in it, and prints the address to open.
+It creates a small Debian 13 container (2 cores, 2 GB memory, 8 GB disk) with Camdwell running in it, and prints the address to open. To update an existing container, type `update` inside it.
 
 The script uses the Proxmox VE community-scripts build engine but lives in the Camdwell repository; Camdwell is not listed on the community-scripts site. As with any script you run as root, [read it first](https://github.com/camdwell/camdwell/blob/main/proxmox/ct/camdwell.sh).
 

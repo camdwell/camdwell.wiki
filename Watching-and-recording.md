@@ -17,6 +17,37 @@ Where a camera has a full-quality stream (HD) and a lighter one (SD), the large 
 - A stream that does not arrive gives way to the other, and the view says so. A recorder that keeps no SD footage plays its HD footage.
 - On the Linux server, HD for a live camera is one more connection to that camera for as long as someone watches it.
 
+## Sound enhancer
+
+Camera microphones are small, far from whoever is speaking, and they hiss. With a camera open large and its sound
+on, **Enhance** cleans the sound up.
+
+- Mac app: the Enhance button, or the E key. The sliders button beside it opens the amounts.
+- iPhone and iPad: the waveform button beside the speaker.
+- Web page: the Enhance button in the large view, and the sliders button beside it.
+
+There are five amounts. Adjust them by ear while the camera plays:
+
+| Amount | What it does |
+|---|---|
+| Noise Reduction | Turns down hiss, hum, fans and steady traffic. Too much muffles voices: start low. |
+| Room Echo | Turns down the ring of the room that makes a voice sound hollow. |
+| Voice Clarity | Brings out the words and takes out boxiness. |
+| Loudness | Brings quiet sound up, and holds loud sound back. |
+| Rumble Cut | Removes wind and low rumble. |
+
+One usual setting serves every camera. Move a slider while a camera is open and that camera gets amounts of its
+own. **Use the Usual** gives the camera back the usual amounts. **Make These the Usual** gives its amounts to every
+camera without its own.
+
+The Enhance switch is each camera's own too: switching it on for one camera leaves the others as they were.
+
+The settings are kept on the device, or in the browser, where you made them. In the apps the sound is cleaned on
+your device. For the web page the server cleans it before sending. The web page can enhance cameras that send G.711
+sound, which is most of them. A camera that sends AAC sound plays in the page as the camera sent it.
+
+The enhancer starts switched off. It works on live and recorded sound.
+
 ## Turn and zoom
 
 Cameras that can move show controls in the large view, with their saved positions. A camera on a Hikvision recorder's coax input can be turned through the recorder: open it large in the web page and press **Add turn and zoom…** (the recorder's login must be saved first).
@@ -27,22 +58,95 @@ The Mac app and the Linux server record what the camera sends, as it is sent. Yo
 
 View-only cameras are not recorded (see [[Adding cameras]]).
 
+### Full-quality recording (Linux server)
+
+The ordinary recording keeps the smaller stream that the wall shows. Full-quality recording keeps each camera you choose in its best picture instead, with its sound, as ordinary MP4 files that any video player opens. Nothing is re-encoded.
+
+- It is off until you choose a folder, and no camera is recorded until you tick it. The folder can be a network share.
+- It makes a second connection to each camera you choose, and main streams are much larger than the smaller ones. Choose a few cameras first, and use the [[Disk calculator]].
+- In the web page: **Settings**, **Full-quality recording**. Type the folder's full path, choose **Use this folder**, choose how many days to keep, then tick the cameras. Each camera can have days of its own.
+- The service must be allowed to write in the folder; see "Recording to another disk" in [[Installing]].
+- Each camera gets a folder for each day, with one file for every ten minutes.
+- Camdwell never takes the disk down to its last bytes. It keeps 5 GB free, or a twentieth of the disk if that is more, and deletes the oldest video first when the disk runs low.
+- If a folder that was used before is not connected, Camdwell writes nothing and says so in Settings. It carries on by itself when the folder comes back.
+- A view-only camera that you tick here is still recorded in full quality.
+- The Mac app does not have full-quality recording.
+
 ## Looking back
 
-A timeline in the large view lets you go back to any moment. In the iPhone and iPad app, the **1 hour**, **6 hours** and **24 hours** buttons jump back and start playing.
+A timeline in the large view lets you go back to any moment. On the web page, a thin band under the timeline shows where footage exists, and the timeline reaches back to the oldest full-quality footage, even when the smaller recording is off. In the iPhone and iPad app, the **1 hour**, **6 hours** and **24 hours** buttons jump back and start playing.
+
+Full-quality footage plays when you ask for it and when the smaller recording does not hold the moment.
+
+### Save clip
+
+On the web page, while you look back, **Save clip** gives you up to an hour of full-quality footage as one MP4 file, with the pictures and sound as they were recorded. Choose a camera and a length of 1, 5 or 15 minutes, counted from the time shown. The button appears only when some camera has full-quality footage, and it is hidden on narrow screens.
 
 ## Movement and events
 
 Each camera is checked about once a second. The moments something moved are marked on the timeline and listed under Events with a picture, so you do not have to search the recording. On Linux this needs FFmpeg, which the installer adds.
 
-## People and animals (optional)
+## People, vehicles, cats and dogs
 
 - **Mac app:** uses macOS's own recognition for people, cats and dogs.
-- **Linux server:** can ask an object-detection service you run yourself. Any that answers the DeepStack request works, such as CodeProject.AI Server.
+- **Linux server:** can recognise people, vehicles, cats and dogs by itself. See below.
+- **Linux server, other ways:** it can ask an object-detection service you run yourself (any that answers the DeepStack request works, such as CodeProject.AI Server), or take detections from another program (see "Rules and detections from outside").
+
+### Built-in recognition (Linux server)
+
+Switch it on in **Settings**, under **Movement and objects**, for all cameras or for chosen ones.
+
+- It looks only where the picture moved, and needs three looks to agree before it says anything.
+- Things that stand still, such as a parked car, are remembered and not announced again until they move.
+- What it finds is marked on the timeline as Camdwell's own, apart from detections that come from outside.
+- It runs on the processor, with no graphics card, and never uses more than half of one core.
+- The first time, Camdwell downloads the recognition library (ONNX Runtime) and the model, and checks them. Settings shows which model is in use.
+- It is weakest at night.
+
+The usual model is YOLOX-Tiny. YOLOX-S is larger. It finds more small and parked vehicles, and takes about twice the time for each look. To choose it:
+
+```sh
+sudo systemctl edit camdwell
+```
+
+Add:
+
+```ini
+[Service]
+Environment=CAMDWELL_DETECT_MODEL=yolox-s
+```
+
+Then restart the service:
+
+```sh
+sudo systemctl restart camdwell
+```
+
+Recognition makes mistakes. Please [report what it gets wrong](https://github.com/camdwell/camdwell/issues).
+
+## Rules and detections from outside (Linux server)
+
+Another program that spots people, vehicles or animals can mark them on a camera's timeline, with a picture.
+
+- A rule is one camera and one label, such as `person`. Add rules in **Settings**, **Detections from outside**.
+- Each rule has its own secret address. Give it to the program that does the spotting. It uses the same form as Surveillance Station's webhook.
+- A rule can keep a picture, follow a weekly schedule, and tell another address (Home Assistant, n8n) about each event. Schedules can be set only through the web address for now.
+- Treat the address like a password. It needs no sign-in, so the address is the only key. If one leaks, choose **New address**. If Camdwell can be reached from the internet, allow that address only from the machine that runs the detector.
+- No rules exist until you add them.
+
+The details are in [RECORDING-AND-RULES.md](https://github.com/camdwell/camdwell/blob/main/RECORDING-AND-RULES.md).
 
 ## Snapshots and video clips
 
 Save or share the picture as it is now from the large view (Mac app, web page, iPhone). The iPhone app also saves a video of what is shown to Photos, exactly as the camera sent it.
+
+### Snapshot library (Linux server)
+
+A copy of each picture that a rule makes is kept for 30 days and up to 2 GB, unless you change that under **Settings**, **Snapshots**. The newest are listed there, and **Show more** lists older ones. Movement events are not copied into it.
+
+### The picture as it is now
+
+`/still/<camera>.jpg` gives the latest picture of a camera. When you are signed in, it just works. For another system, such as Home Assistant, make a key in **Settings** and add it to the address.
 
 ## Looking back through a recorder
 

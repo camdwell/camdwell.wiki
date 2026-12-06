@@ -13,9 +13,19 @@ When you ask for help, say which Camdwell you use (iPhone, Mac or server), its v
 
 Use the login of the camera itself, not of a phone app or cloud account. Many cameras need RTSP or ONVIF switched on first, and some need a separate user for it. If the account is locked after wrong passwords, wait (often 30 minutes) or restart the camera before trying again.
 
-## "The camera may already have as many viewers as it allows"
+## "This camera has no room for another viewer"
 
-Some cameras serve only two to four viewers at once, counting every app and recorder watching them. Close another viewer, or let a Camdwell server watch the camera once and view through the server.
+Some cameras serve only two to four viewers at once, counting every app and recorder watching them. When a camera
+is full it refuses the next viewer, and Camdwell says so.
+
+- On the Mac, the large view keeps showing the wall's picture and its sound, and says "Camera is full". Snapshot
+  still works.
+- On the iPhone and iPad, the wall tile gives its place to the large view and takes it back when you close it.
+- A camera may play in SD but refuse HD, because HD is a connection of its own.
+
+To make room, close another viewer, or let a Camdwell server watch the camera once and view through the server.
+Older versions of Camdwell did not tell the camera when they stopped watching, and some cameras held the place for
+a while. If a camera stays full after you update, restart the camera once.
 
 ## A tile takes a long time to show
 
@@ -29,10 +39,25 @@ Blocks when something moves mean the bit rate limit is too low. Stutter usually 
 
 - Sound must be switched on in the camera's own settings, as G.711 or AAC.
 - In look-back through a recorder, there is sound only if the recorder kept it for that camera. The app says "This recording has no sound." when it did not.
+- The web page shows no Enhance button for a camera that sends AAC sound. The sound still plays.
 
 ## The server will not record to my disk
 
-The service may only write where it is allowed. Add the folder with `sudo systemctl edit camdwell` (see [[Installing]]) and restart the service.
+The service may only write where it is allowed. Add the folder with `sudo systemctl edit camdwell` (see [[Installing]]), written as `ReadWritePaths=-/your/folder` with the `-` in front, and restart the service. Without the `-`, the service will not start while that folder is missing.
+
+## Full-quality recording says the disk is not connected
+
+If a folder that was used before has lost its marker file, usually because a share or disk is not mounted, Camdwell writes nothing and says so in Settings. This stops it filling the server's own disk by mistake. Connect the disk. Camdwell looks again every half minute and carries on by itself. A disk that was mounted only after Camdwell started may need `sudo systemctl restart camdwell`. Do not delete the small `.camdwell-recordings` file in the folder.
+
+If Settings says the folder is on the server's own disk and you meant another disk or a share, it is not connected. Switch full-quality recording off, connect the disk, and choose the folder again.
+
+## No movement marks on the timeline (Linux server)
+
+Movement is found with FFmpeg. If FFmpeg is not installed, nothing is marked, and everything else still works. The installer adds it.
+
+## Recognition of people and vehicles does not run
+
+Open Settings, under Movement and objects. It shows whether recognition is on, which model is in use, and the reason if it is off. The first time, Camdwell downloads the recognition library and the model, so the server needs to reach the internet once. Recognition is weakest at night. If it gets something wrong, please [tell us](https://github.com/camdwell/camdwell/issues).
 
 ## The web page will not open
 

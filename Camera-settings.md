@@ -21,7 +21,7 @@ Most cameras send two streams: a large one (main) and a small one (sub).
 
 - The wall uses the small stream where the camera has one, so many tiles play at once without straining the network or the device.
 - The large view uses the main stream in the Mac and iPhone apps, and the small one on the server's web page, until you choose otherwise with its **HD** and **SD** buttons. It shows which is playing and how much data it uses.
-- **The Linux server (0.4.x) shows and records the small stream.** If you want sharper recordings from the server, raise the second stream's resolution and bit rate in the camera, for example to 1280×720 at 1 to 2 Mbit/s.
+- **The Linux server's ordinary recording keeps the small stream.** For sharper recordings, either raise the second stream's resolution and bit rate in the camera, for example to 1280×720 at 1 to 2 Mbit/s, or switch on full-quality recording, which keeps the main stream (see [[Watching and recording]]).
 
 Make sure the second stream is switched on; some cameras ship with it off.
 

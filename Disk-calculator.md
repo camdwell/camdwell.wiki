@@ -17,7 +17,7 @@ If you record only part of the day, multiply by hours ÷ 24. Then add a tenth: C
 
 ## Step 1: find the bit rate
 
-The surest figure is the one set in the camera (see [[Camera settings]]) for the stream that is recorded. **The Camdwell Linux server 0.4.x records the camera's second (small) stream.**
+The surest figure is the one set in the camera (see [[Camera settings]]) for the stream that is recorded. **The Camdwell Linux server's ordinary recording keeps the camera's second (small) stream. Full-quality recording, if you switch it on, keeps the main stream instead; see [[Watching and recording]].**
 
 If you do not know it yet, these are starting points for a busy scene at 15 to 20 frames a second:
 
