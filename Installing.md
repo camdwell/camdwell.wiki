@@ -8,13 +8,13 @@ Downloads are on the [releases page](https://github.com/camdwell/camdwell/releas
 2. Open it and drag Camdwell to Applications.
 3. The first time it runs, macOS asks to let it find devices on your local network. Choose **Allow**; without it Camdwell cannot see your cameras.
 
-The file is named `Camdwell-<version>.dmg`; for this release it is `Camdwell-0.5.12.dmg`.
+The file is named `Camdwell-<version>.dmg`.
 
 Needs macOS 14 or later on Apple silicon.
 
 ## Linux
 
-For Debian 13 or Ubuntu 24.04 on 64-bit Intel/AMD. Download `camdwell-<version>-linux-x86_64.tar.gz`. It is on the [latest release](https://github.com/camdwell/camdwell/releases/latest). The Linux server has its own version number (0.5.2 in release 0.5.12), so the file is named `camdwell-0.5.2-linux-x86_64.tar.gz`. Then:
+For Debian 13 or Ubuntu 24.04 on 64-bit Intel/AMD. Download `camdwell-<version>-linux-x86_64.tar.gz`. It is on the [latest release](https://github.com/camdwell/camdwell/releases/latest). The Linux server has its own version number, which the file name carries, so it can differ from the release's number. Then:
 
 ```sh
 tar xzf camdwell-*-linux-x86_64.tar.gz
