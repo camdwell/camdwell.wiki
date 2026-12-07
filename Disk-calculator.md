@@ -79,6 +79,6 @@ The sum behind it: **days = disk (TB) × 1,000 × 0.9 ÷ (total Mbit/s × 10.8)*
 - Buy a drive made for recording all day (sold as "surveillance" or "NAS" drives). Desktop drives and SMR drives cope badly with constant writing.
 - An SD card or a cheap USB stick wears out quickly under constant recording.
 - One disk is one point of failure. If the recordings matter, use two disks as a mirror, or copy the important moments elsewhere.
-- Sound adds 0.06 Mbit/s or less per camera, small enough to ignore.
+- Sound adds about 0.07 Mbit/s or less per camera, small enough to ignore.
 
 The figures here are estimates. After Camdwell has recorded for a day, the size of that day's folder is the real answer.

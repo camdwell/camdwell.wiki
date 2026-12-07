@@ -7,11 +7,13 @@ cd App && xcodegen generate       # the Mac app; then build the Camdwell scheme 
 cd iOS && xcodegen generate       # the iPhone and iPad app; open CamdwellIOS.xcodeproj
 ```
 
-Everything is written in Swift with no third-party code in it. On Linux, movement detection runs FFmpeg as a separate program when it is installed.
+Everything is written in Swift. The only third-party code in the repository is the C header of Microsoft's ONNX Runtime (MIT licence, in `Sources/COrt` with its notices), which the server's recognition talks to; the library itself is downloaded when recognition is switched on. On Linux, movement detection runs FFmpeg as a separate program when it is installed.
 
 | Folder | What it holds |
 |---|---|
 | `Sources/CamKit` | The shared engine: discovery, ONVIF, RTSP, recording |
+| `Sources/CamDetect` | Recognition of people, vehicles and animals |
+| `Sources/COrt` | The bridge to ONNX Runtime |
 | `Sources/camdwell` | The Linux server and its web page |
 | `Sources/camdwell-scan` | A command-line test tool |
 | `App/` | The Mac app |

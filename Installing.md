@@ -24,7 +24,7 @@ sudo sh install.sh
 
 The installer also installs FFmpeg, which Camdwell uses to notice movement. Everything else works without it.
 
-To upgrade, run the installer again over the older version. It keeps your settings.
+To upgrade, unpack the newer download and run its `install.sh` the same way. It keeps your settings and restarts Camdwell. (A Proxmox container updates differently: see below.)
 
 Open `http://<that machine>:8719` in a browser and choose a password.
 

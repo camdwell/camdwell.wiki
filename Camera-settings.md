@@ -1,6 +1,6 @@
 # Camera settings
 
-Camdwell shows and records exactly what the camera sends; it never re-encodes. So the picture, the delay before a tile appears, the disk space used and how smoothly video plays are all decided in the camera's own settings page (or the recorder's, for cameras behind one). These are the settings that matter most.
+Camdwell shows and records exactly what the camera sends; it never re-encodes the picture. So the picture, the delay before a tile appears, the disk space used and how smoothly video plays are all decided in the camera's own settings page (or the recorder's, for cameras behind one). These are the settings that matter most.
 
 ## Quick recommendations
 

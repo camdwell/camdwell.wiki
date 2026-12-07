@@ -1,5 +1,7 @@
 # Away from home
 
+> Written for release 0.5.12 (Linux server 0.5.2), which is coming. The current release (0.4.4, Linux server 0.4.3) has some of this missing: full-quality recording, rules and the snapshot library, built-in recognition, and the sound enhancer are in the [0.5.12 beta](https://github.com/camdwell/camdwell/releases) and the iPhone beta.
+
 Remote viewing is off unless you turn it on. There are two ways.
 
 ## A private network to your home
@@ -35,7 +37,7 @@ Environment=CAMDWELL_TRUSTED_PROXIES=192.168.1.20
 
 Then `sudo systemctl restart camdwell`. The proxy must add `X-Forwarded-For`. A Cloudflare tunnel does; nginx does with `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`. Name only a proxy you run: the server believes what it says about who is asking.
 
-A browser where you have signed in with the owner's password is remembered (the apps from their next version). If strangers are guessing passwords, it still gets in quickly. Changing the password forgets every remembered device.
+A browser where you have signed in with the owner's password before is remembered (the Mac and iPhone apps too, from their next builds). It has a sign-in lane of its own, so strangers guessing passwords, even from the same address, can neither lock it out nor slow it down. Changing the password forgets every remembered device.
 
 ### Keep it safe
 

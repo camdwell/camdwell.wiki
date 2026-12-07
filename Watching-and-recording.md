@@ -1,5 +1,7 @@
 # Watching and recording
 
+> Written for release 0.5.12 (Linux server 0.5.2), which is coming. The current release (0.4.4, Linux server 0.4.3) has some of this missing: full-quality recording, rules and the snapshot library, built-in recognition, and the sound enhancer are in the [0.5.12 beta](https://github.com/camdwell/camdwell/releases) and the iPhone beta.
+
 ## The live wall
 
 Every camera on one screen, straight from the camera with no re-encoding. Click or tap a tile for the large view, with sound from cameras that send it (G.711 and AAC).
@@ -50,7 +52,7 @@ The enhancer starts switched off. It works on live and recorded sound.
 
 ## Turn and zoom
 
-Cameras that can move show controls in the large view, with their saved positions. A camera on a Hikvision recorder's coax input can be turned through the recorder: open it large in the web page and press **Add turn and zoom…** (the recorder's login must be saved first).
+Cameras that can move show controls in the large view, with their saved positions. A camera on a Hikvision recorder's coax input can be turned through the recorder: open it large in the web page and press **Add Turn and Zoom…** (the recorder's login must be saved first).
 
 ## Recording
 
@@ -64,7 +66,7 @@ The ordinary recording keeps the smaller stream that the wall shows. Full-qualit
 
 - It is off until you choose a folder, and no camera is recorded until you tick it. The folder can be a network share.
 - It makes a second connection to each camera you choose, and main streams are much larger than the smaller ones. Choose a few cameras first, and use the [[Disk calculator]].
-- In the web page: **Settings**, **Full-quality recording**. Type the folder's full path, choose **Use this folder**, choose how many days to keep, then tick the cameras. Each camera can have days of its own.
+- In the web page: **Settings**, **Full-quality recording**. Type the folder's full path, choose **Use This Folder**, choose how many days to keep, then tick the cameras. Each camera can have days of its own.
 - The service must be allowed to write in the folder; see "Recording to another disk" in [[Installing]].
 - Each camera gets a folder for each day, with one file for every ten minutes.
 - Camdwell never takes the disk down to its last bytes. It keeps 5 GB free, or a twentieth of the disk if that is more, and deletes the oldest video first when the disk runs low.
@@ -131,7 +133,7 @@ Another program that spots people, vehicles or animals can mark them on a camera
 - A rule is one camera and one label, such as `person`. Add rules in **Settings**, **Detections from outside**.
 - Each rule has its own secret address. Give it to the program that does the spotting. It uses the same form as Surveillance Station's webhook.
 - A rule can keep a picture, follow a weekly schedule, and tell another address (Home Assistant, n8n) about each event. Schedules can be set only through the web address for now.
-- Treat the address like a password. It needs no sign-in, so the address is the only key. If one leaks, choose **New address**. If Camdwell can be reached from the internet, allow that address only from the machine that runs the detector.
+- Treat the address like a password. It needs no sign-in, so the address is the only key. If one leaks, choose **New Address**. If Camdwell can be reached from the internet, allow that address only from the machine that runs the detector.
 - No rules exist until you add them.
 
 The details are in [RECORDING-AND-RULES.md](https://github.com/camdwell/camdwell/blob/main/RECORDING-AND-RULES.md).
@@ -142,7 +144,7 @@ Save or share the picture as it is now from the large view (Mac app, web page, i
 
 ### Snapshot library (Linux server)
 
-A copy of each picture that a rule makes is kept for 30 days and up to 2 GB, unless you change that under **Settings**, **Snapshots**. The newest are listed there, and **Show more** lists older ones. Movement events are not copied into it.
+A copy of each picture that a rule makes is kept for 30 days and up to 2 GB, unless you change that under **Settings**, **Snapshots**. The newest are listed there, and **Show More** lists older ones. Movement events are not copied into it.
 
 ### The picture as it is now
 

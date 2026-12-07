@@ -32,7 +32,7 @@ They work alone or together. A common setup is the Linux server recording at hom
 
 ## Privacy
 
-Camdwell talks to your cameras and to nothing else. It sends no usage data. Remote viewing is off unless you turn it on. See the [privacy page](https://camdwell.com/privacy.html).
+Camdwell talks to your cameras and to the addresses you give it, and sends no usage data. The only thing it fetches by itself is the recognition library and model, once, if you switch recognition on (and Cloudflare's connector, if you choose a Cloudflare tunnel in the Mac app). Remote viewing is off unless you turn it on. See the [privacy page](https://camdwell.com/privacy.html).
 
 ## Links
 
