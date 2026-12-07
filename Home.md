@@ -2,7 +2,7 @@
 
 Camdwell finds the cameras on your network and shows them all on one screen. It records them, lets you look back through the day, and moves the cameras that can move. Your video stays on your own disk: there is no account and no cloud.
 
-**Status: under development.** It works on the author's cameras (Hikvision, Uniview and generic ONVIF models). Expect rough edges, and please [report what does not work](https://github.com/camdwell/camdwell/issues).
+**Status: young and under development.** Work started on 28 November 2026. It is built with heavy AI help (Claude Code), directed and tested by one person: see [how Camdwell is made](https://github.com/camdwell/camdwell#how-camdwell-is-made). It works on the author's cameras (Hikvision, Uniview and generic ONVIF models), where it runs beside Surveillance Station, not instead of it. Expect rough edges, and please [report what does not work](https://github.com/camdwell/camdwell/issues).
 
 ![The Camdwell camera wall in a browser](https://raw.githubusercontent.com/camdwell/camdwell/main/docs/wall.jpg)
 
