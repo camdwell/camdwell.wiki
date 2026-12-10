@@ -4,7 +4,7 @@ Remote viewing is off unless you turn it on. There are two ways.
 
 ## A private network to your home
 
-A VPN to your home, or a private network such as Tailscale, makes your phone behave as if it were at home. The app then reaches the cameras directly and no server is needed. This is the simplest and the safest way.
+If your phone already has a private connection to your home network, set up outside Camdwell (for example a VPN on your router, or Tailscale), it behaves as if it were at home. Camdwell has no VPN of its own; it simply uses that connection to reach the cameras directly, and no server is needed. This is the simplest and the safest way.
 
 ## Through the Camdwell server
 
