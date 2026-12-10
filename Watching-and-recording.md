@@ -1,7 +1,5 @@
 # Watching and recording
 
-> Written for release 0.5.12 (Linux server 0.5.2), which is coming. The current release (0.4.4, Linux server 0.4.3) has some of this missing: full-quality recording, rules and the snapshot library, built-in recognition, and the sound enhancer are in the [0.5.12 beta](https://github.com/camdwell/camdwell/releases) and the iPhone beta.
-
 ## The live wall
 
 Every camera on one screen, straight from the camera with no re-encoding. Click or tap a tile for the large view, with sound from cameras that send it (G.711 and AAC).
@@ -18,6 +16,7 @@ Where a camera has a full-quality stream (HD) and a lighter one (SD), the large 
 - Until you first choose, the web page and cameras that come through a server show SD, and cameras a device reaches itself show HD.
 - A stream that does not arrive gives way to the other, and the view says so. A recorder that keeps no SD footage plays its HD footage.
 - On the Linux server, HD for a live camera is one more connection to that camera for as long as someone watches it.
+- Recorders often send a 16:9 camera as a half-width picture (960×1080 or 1280×1440), and analogue cameras as 960×480, 960×576 or 704/720 wide. Camdwell shows these at their true shape on the web page (server 0.5.4 and later), in the Mac app (0.5.15 and later) and in the iPhone app (1.0.18 and later); the line beside the name still gives the size the camera sends.
 
 ## Sound enhancer
 

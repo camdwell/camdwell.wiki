@@ -29,7 +29,9 @@ a while. If a camera stays full after you update, restart the camera once.
 
 ## A tile takes a long time to show
 
-Turn off the camera's "smart" encoding (Hikvision H.264+/H.265+, Uniview U-Code). These modes send key pictures rarely, and video cannot start until one arrives. Then set the I-frame interval equal to the frame rate; see [[Camera settings]].
+A camera that sends a complete picture only every few seconds cannot start until the next one comes. The large view then says how far apart its complete pictures are, and calls it **slow to start** when the start really did wait three seconds or more. For a camera on a Hikvision recorder whose login Camdwell has (the one used for looking back), the Mac app (0.5.16 and later) and the iPhone app (1.0.19 and later) ask the recorder for a complete picture as soon as they are kept waiting, and the picture usually comes within a fraction of a second.
+
+The lasting fix is in the camera: turn off the camera's "smart" encoding (Hikvision H.264+/H.265+, Uniview U-Code). These modes send key pictures rarely, and video cannot start until one arrives. Then set the I-frame interval equal to the frame rate; see [[Camera settings]].
 
 ## The picture breaks into blocks or stutters
 

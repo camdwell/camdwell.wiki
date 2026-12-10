@@ -10,7 +10,7 @@ Camdwell finds the cameras on your network and shows them all on one screen. It 
 
 | I want to… | Page |
 |---|---|
-| Put Camdwell on a Mac, a Linux machine or Proxmox | [[Installing]] |
+| Put Camdwell on a Mac, a Linux machine, Docker or Proxmox | [[Installing]] |
 | Get my cameras to show | [[Adding cameras]] |
 | Set up my cameras for a good picture (frame rate, GOP, bit rate) | [[Camera settings]] |
 | Work out how big a disk I need | [[Disk calculator]] |
@@ -23,10 +23,10 @@ Camdwell finds the cameras on your network and shows them all on one screen. It 
 
 | | Mac app | Linux server | iPhone and iPad app |
 |---|---|---|---|
-| For | A Mac that is on when you want to watch | A small always-on machine or a Proxmox container | Watching from your phone or tablet |
+| For | A Mac that is on when you want to watch | A small always-on machine, a NAS or a Proxmox container | Watching from your phone or tablet |
 | You use it through | The app | A web page, from any device on your network | The app |
 | Records | Yes | Yes | No (it plays what a server or recorder kept) |
-| Needs | macOS 14 or later, Apple silicon | Debian 13 or Ubuntu 24.04, 64-bit Intel/AMD | iOS or iPadOS 17 or later |
+| Needs | macOS 14 or later, Apple silicon | Debian 13 or Ubuntu 24.04, or Docker; 64-bit Intel/AMD | iOS or iPadOS 17 or later |
 
 They work alone or together. A common setup is the Linux server recording at home, with the phone app watching through it.
 
@@ -38,5 +38,5 @@ Camdwell talks to your cameras and to the addresses you give it, and sends no us
 
 - Website: [camdwell.com](https://camdwell.com)
 - Downloads: [releases](https://github.com/camdwell/camdwell/releases)
-- iPhone and iPad beta: [testflight.apple.com/join/R3EPhBHa](https://testflight.apple.com/join/R3EPhBHa)
+- iPhone and iPad: [App Store](https://apps.apple.com/app/id6840964698), and the beta of the next version: [testflight.apple.com/join/R3EPhBHa](https://testflight.apple.com/join/R3EPhBHa)
 - Questions and problems: [issues](https://github.com/camdwell/camdwell/issues) or support@camdwell.com

@@ -57,6 +57,23 @@ The `-` lets the service start even when the disk is not connected. Restart the 
 
 An older server reads `settings.json` but drops what it does not know the next time it saves: the full-quality folder and cameras, the rules and their secret addresses, and the snapshot limits. Keep a copy of `settings.json` before you go back. Full-quality recordings are ordinary MP4 files and stay where they are.
 
+## Docker and Synology Container Manager
+
+The Linux server is also an image, `ghcr.io/camdwell/camdwell`, for Docker, Podman or Synology Container Manager on 64-bit Intel/AMD. `latest` is the newest release; a tag such as `0.5.5` pins a server version. Use the host's network, so that Camdwell can find your cameras (discovery uses multicast, which a container's own network does not pass on):
+
+```sh
+docker run -d --name camdwell --restart unless-stopped --network host \
+  -e TZ=Europe/London -v ./camdwell:/var/lib/camdwell ghcr.io/camdwell/camdwell:latest
+```
+
+or use the [compose file](https://github.com/camdwell/camdwell/blob/main/packaging/docker/compose.yaml). On a Synology NAS: Container Manager, Project, Create, paste the compose file and change the folders to ones on your volume (for example `/volume1/docker/camdwell`). Then open `http://<that machine>:8719` and choose a password.
+
+Set `TZ` to your time zone so that rule schedules and times are right. Settings, the smaller recording and events live in the folder mounted at `/var/lib/camdwell`. For full-quality recording, mount another folder or share (for example at `/recordings`) and choose it under Settings.
+
+To update, pull the newer image and recreate the container, for example `docker compose pull && docker compose up -d` in the compose file's folder. Settings and recordings stay in the mounted folders, and a newer server takes them over as they are.
+
+The image runs Camdwell as its own user (number 8719), not as root, and includes FFmpeg. Recording many cameras, and recognition in particular, is real work: on a small NAS start with a few cameras and watch its load. Models with an ARM processor cannot run the image yet.
+
 ## Proxmox
 
 Run this in the Proxmox VE host's shell:
@@ -71,7 +88,9 @@ The script uses the Proxmox VE community-scripts build engine but lives in the C
 
 ## iPhone and iPad
 
-The app is in public beta through Apple's TestFlight; its App Store version is waiting for Apple's review.
+The app is on the [App Store](https://apps.apple.com/app/id6840964698).
+
+New versions come to a public beta first, through Apple's TestFlight. The beta also works where the App Store does not list Camdwell yet. To join it:
 
 1. Install Apple's [TestFlight](https://apps.apple.com/app/testflight/id899247664) app from the App Store.
 2. On the iPhone or iPad, open **[testflight.apple.com/join/R3EPhBHa](https://testflight.apple.com/join/R3EPhBHa)**, or point its camera at this code:

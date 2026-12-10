@@ -1,7 +1,5 @@
 # Away from home
 
-> Written for release 0.5.12 (Linux server 0.5.2), which is coming. The current release (0.4.4, Linux server 0.4.3) has some of this missing: full-quality recording, rules and the snapshot library, built-in recognition, and the sound enhancer are in the [0.5.12 beta](https://github.com/camdwell/camdwell/releases) and the iPhone beta.
-
 Remote viewing is off unless you turn it on. There are two ways.
 
 ## A private network to your home
