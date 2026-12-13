@@ -101,4 +101,6 @@ New versions come to a public beta first, through Apple's TestFlight. The beta a
 
 Needs iOS or iPadOS 17 or later. It is free for up to four cameras; Camdwell Plus is a single purchase that shows as many as you have. The first time it runs, allow it to find devices on your local network.
 
+Version 1.0.20 adds monitor mode, picture in picture, widgets and saving a clip while looking back; it comes to the beta first. They are described in [[Watching and recording]].
+
 Next: [[Adding cameras]]

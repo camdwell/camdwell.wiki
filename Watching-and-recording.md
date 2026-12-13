@@ -4,6 +4,33 @@
 
 Every camera on one screen, straight from the camera with no re-encoding. Click or tap a tile for the large view, with sound from cameras that send it (G.711 and AAC).
 
+## Monitor mode (iPhone and iPad)
+
+For a device left showing your cameras, such as a spare iPad on a charger. From version 1.0.20: **Settings**, **Monitor mode**, **Monitor Mode**.
+
+- After a few seconds without a touch, the wall's buttons go away. Touch the screen to bring them back. With VoiceOver or Switch Control on, the buttons stay where they are.
+- The screen stays on while Camdwell is in front.
+- **Show the Next Wall** lets your walls take turns by themselves. It needs two or more walls, and a wall stays for at least 30 seconds after the screen is touched.
+- **Dim at Night** turns the screen down between **Dim From** and **Dim Until**, to the **Brightness at Night** you choose. The screen is turned down, never up. A touch brings your own brightness back for a minute, and in the morning it returns by itself.
+- To keep the device on Camdwell alone, switch on Guided Access in the Settings app, under Accessibility.
+
+## Picture in picture (iPhone and iPad)
+
+From version 1.0.20, a camera's large view has a button at the top right that floats the camera in a small window over your other apps. Touch the window's own button to bring the camera back to Camdwell, or close the window to stop it.
+
+- **Settings**, **Picture in Picture**, **Float the Camera When Leaving** floats the camera by itself when you leave Camdwell from a large view.
+- A floating camera stays connected and keeps using data until its window is closed.
+- With Lock Camdwell on, a camera does not float by itself. One you float with the button stays on screen while Camdwell is locked.
+
+## Widgets (iPhone and iPad)
+
+From version 1.0.20. Touch and hold the Home Screen or the Lock Screen, add a Camdwell widget, then touch and hold the widget and choose **Edit Widget** to pick the camera.
+
+- **Camera Picture** (Home Screen) shows a camera's latest picture, its name and the time the picture was taken. Touch it to open the camera.
+- **Open Camera** (Lock Screen) opens a camera in Camdwell. It shows no picture.
+- A widget is not live. It shows the picture from when Camdwell last showed that camera, and says how old it is. Open Camdwell to bring it up to date.
+- The picture is kept on the device for the widget only, left out of device backups, and removed when the widget or the camera is removed. None is kept while Lock Camdwell is on.
+
 ## From one camera to the next
 
 With a camera open large, move to the one before or after it on the wall: swipe left or right on iPhone and iPad, or press the left and right arrow keys in the Mac app and on the web page (both also have two small arrow buttons). Past the last camera comes the first. In the Mac app the timeline's ten-second steps take Shift while a camera is open.
@@ -83,6 +110,8 @@ Full-quality footage plays when you ask for it and when the smaller recording do
 
 On the web page, while you look back, **Save clip** gives you up to an hour of full-quality footage as one MP4 file, with the pictures and sound as they were recorded. Choose a camera and a length of 1, 5 or 15 minutes, counted from the time shown. The button appears only when some camera has full-quality footage, and it is hidden on narrow screens.
 
+On iPhone and iPad, from version 1.0.20: while you look back, touch **Start Here** at the moment the clip should begin and **End Here** where it should stop, then **Save Clip**. The clip goes to Photos, and **Share the Clip** sends it elsewhere. A Camdwell server hands over its full-quality recording in moments, up to an hour. Footage from a recorder is saved as it plays, up to ten minutes; leave the camera open until it is done.
+
 ## Movement and events
 
 Each camera is checked about once a second. The moments something moved are marked on the timeline and listed under Events with a picture, so you do not have to search the recording. On Linux this needs FFmpeg, which the installer adds.
@@ -139,7 +168,7 @@ The details are in [RECORDING-AND-RULES.md](https://github.com/camdwell/camdwell
 
 ## Snapshots and video clips
 
-Save or share the picture as it is now from the large view (Mac app, web page, iPhone). The iPhone app also saves a video of what is shown to Photos, exactly as the camera sent it.
+Save or share the picture as it is now from the large view (Mac app, web page, iPhone). The iPhone app also saves a video of what is shown to Photos, exactly as the camera sent it. To save a stretch of recorded footage instead, see [Save clip](#save-clip).
 
 ### Snapshot library (Linux server)
 

@@ -70,6 +70,20 @@ journalctl -u camdwell -e
 
 Check that port 8719 is not blocked by a firewall on that machine.
 
+## A widget shows an old picture, or words in place of one
+
+- A widget is not live. Its picture is from when Camdwell last showed that camera; open Camdwell and let the camera show to bring it up to date.
+- **Choose a camera:** touch and hold the widget, choose **Edit Widget** and pick one.
+- **Camera removed:** the camera is no longer in Camdwell. Pick another, or remove the widget.
+- **Needs Camdwell Plus:** the camera is beyond the four that the free app shows.
+- With Lock Camdwell on, no picture is kept, so the widget only opens the camera.
+
+## A camera will not float (picture in picture)
+
+- The button works once the camera is playing. If it says the camera cannot float yet, wait for the picture and try again.
+- With Lock Camdwell on, a camera does not float by itself when you leave; use the button.
+- It needs version 1.0.20 or later.
+
 ## Camdwell Plus shows as locked
 
 Open Settings, Camdwell Plus, **Restore an Earlier Purchase** while signed in to the App Store with the same Apple account. Refunds are handled by Apple at reportaproblem.apple.com.
