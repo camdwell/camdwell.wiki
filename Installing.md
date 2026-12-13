@@ -12,6 +12,8 @@ The file is named `Camdwell-<version>.dmg`.
 
 Needs macOS 14 or later on Apple silicon.
 
+Version 0.5.17 adds monitor mode, a floating camera, a widget and saving a clip while looking back. They are described in [[Watching and recording]].
+
 ## Linux
 
 For Debian 13 or Ubuntu 24.04 on 64-bit Intel/AMD. Download `camdwell-<version>-linux-x86_64.tar.gz`. It is on the [latest release](https://github.com/camdwell/camdwell/releases/latest). The Linux server has its own version number, which the file name carries, so it can differ from the release's number. Then:

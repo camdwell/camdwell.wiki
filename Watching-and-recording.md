@@ -4,9 +4,11 @@
 
 Every camera on one screen, straight from the camera with no re-encoding. Click or tap a tile for the large view, with sound from cameras that send it (G.711 and AAC).
 
-## Monitor mode (iPhone and iPad)
+## Monitor mode
 
-For a device left showing your cameras, such as a spare iPad on a charger. From version 1.0.20: **Settings**, **Monitor mode**, **Monitor Mode**.
+For a screen left showing your cameras: a spare iPad on a charger, a Mac behind a screen on the wall, or a browser on a tablet.
+
+**iPhone and iPad** (from version 1.0.20): **Settings**, **Monitor mode**, **Monitor Mode**.
 
 - After a few seconds without a touch, the wall's buttons go away. Touch the screen to bring them back. With VoiceOver or Switch Control on, the buttons stay where they are.
 - The screen stays on while Camdwell is in front.
@@ -14,22 +16,47 @@ For a device left showing your cameras, such as a spare iPad on a charger. From 
 - **Dim at Night** turns the screen down between **Dim From** and **Dim Until**, to the **Brightness at Night** you choose. The screen is turned down, never up. A touch brings your own brightness back for a minute, and in the morning it returns by itself.
 - To keep the device on Camdwell alone, switch on Guided Access in the Settings app, under Accessibility.
 
-## Picture in picture (iPhone and iPad)
+**Mac** (from version 0.5.17): **Settings**, **Monitor**, **Monitor mode**.
 
-From version 1.0.20, a camera's large view has a button at the top right that floats the camera in a small window over your other apps. Touch the window's own button to bring the camera back to Camdwell, or close the window to stop it.
+- Ten seconds after the pointer last moved, the toolbar and the timeline hide and the wall fills the window. Move the pointer over the window to bring them back.
+- The display stays on while the wall is in front and not covered by another window.
+- **Show the next wall** lets your walls take turns by themselves. It needs two or more walls, and a wall stays for at least 30 seconds after you touch the Mac.
+- **Dim at night** darkens the picture between **Dim from** and **Dim until**, to the **Brightness at night** you choose. The display's own brightness is left alone. Moving the pointer brings the full picture back for a minute.
+- Nothing hides or turns while a camera is open large or a setup window is showing.
+
+**Web page** (from server 0.5.6): the **Monitor** button at the top. Each browser keeps its own choices, so every screen can be set up differently, and an account that can only watch may use it too.
+
+- Ten seconds after the last touch the top of the page goes away and the wall fills the screen. A touch brings it back; that touch does not open a camera.
+- **Show the next wall**, **Dim at night**, **Dim from**, **Dim until** and **Brightness at night** work as in the apps.
+- **Fill the Screen** takes away the browser's own bars.
+- The browser keeps the screen on only when the page is opened through an https address or on the server's own machine. Otherwise set the tablet itself never to sleep.
+
+## A floating camera
+
+**iPhone and iPad** (picture in picture, from version 1.0.20): a camera's large view has a button at the top right that floats the camera in a small window over your other apps. Touch the window's own button to bring the camera back to Camdwell, or close the window to stop it.
 
 - **Settings**, **Picture in Picture**, **Float the Camera When Leaving** floats the camera by itself when you leave Camdwell from a large view.
 - A floating camera stays connected and keeps using data until its window is closed.
 - With Lock Camdwell on, a camera does not float by itself. One you float with the button stays on screen while Camdwell is locked.
 
-## Widgets (iPhone and iPad)
+**Mac** (from version 0.5.17): with a camera shown large, click **Float** or press F; or right-click a tile and choose **Float in a Small Window**. The camera plays in a small window that stays above your other apps and comes along to every desktop. Drag its corner to resize it; close it, or choose **Stop Floating**, to end it. It is a second connection to the camera, so a camera that allows only a few viewers may refuse it.
 
-From version 1.0.20. Touch and hold the Home Screen or the Lock Screen, add a Camdwell widget, then touch and hold the widget and choose **Edit Widget** to pick the camera.
+**Web page** (from server 0.5.6): a camera shown large has a **Float** button that puts it in the browser's own floating window. The button shows only in browsers that have such a window; it was tried in Chrome. The floating window closes when you close the large view.
+
+## Widgets
+
+**iPhone and iPad** (from version 1.0.20): touch and hold the Home Screen or the Lock Screen, add a Camdwell widget, then touch and hold the widget and choose **Edit Widget** to pick the camera.
 
 - **Camera Picture** (Home Screen) shows a camera's latest picture, its name and the time the picture was taken. Touch it to open the camera.
 - **Open Camera** (Lock Screen) opens a camera in Camdwell. It shows no picture.
 - A widget is not live. It shows the picture from when Camdwell last showed that camera, and says how old it is. Open Camdwell to bring it up to date.
 - The picture is kept on the device for the widget only, left out of device backups, and removed when the widget or the camera is removed. None is kept while Lock Camdwell is on.
+
+**Mac** (from version 0.5.17): right-click the desktop and choose **Edit Widgets**, find Camdwell and drag **Camera Picture** to the desktop or to Notification Centre, in any of three sizes. Then right-click the widget, choose **Edit "Camdwell"** and pick the camera.
+
+- It shows the camera's latest picture, its name and the time the picture was taken. Click it to open that camera in Camdwell.
+- The picture is brought up to date every five minutes while Camdwell is open. A camera marked view-only is refreshed only while its wall is showing.
+- The picture is kept on the Mac for the widget only, left out of backups, and removed when the widget or the camera is removed.
 
 ## From one camera to the next
 
@@ -111,6 +138,8 @@ Full-quality footage plays when you ask for it and when the smaller recording do
 On the web page, while you look back, **Save clip** gives you up to an hour of full-quality footage as one MP4 file, with the pictures and sound as they were recorded. Choose a camera and a length of 1, 5 or 15 minutes, counted from the time shown. The button appears only when some camera has full-quality footage, and it is hidden on narrow screens.
 
 On iPhone and iPad, from version 1.0.20: while you look back, touch **Start Here** at the moment the clip should begin and **End Here** where it should stop, then **Save Clip**. The clip goes to Photos, and **Share the Clip** sends it elsewhere. A Camdwell server hands over its full-quality recording in moments, up to an hour. Footage from a recorder is saved as it plays, up to ten minutes; leave the camera open until it is done.
+
+In the Mac app, from version 0.5.17: while you look back at a camera that a Camdwell server records in full quality, click **Start Here** at the moment the clip should begin and **End Here** where it should stop, then **Save Clip…** and choose where the MP4 file goes. A clip can be up to an hour long. Footage that a recorder keeps cannot be saved from the Mac app yet.
 
 ## Movement and events
 

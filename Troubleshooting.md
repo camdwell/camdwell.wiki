@@ -77,12 +77,16 @@ Check that port 8719 is not blocked by a firewall on that machine.
 - **Camera removed:** the camera is no longer in Camdwell. Pick another, or remove the widget.
 - **Needs Camdwell Plus:** the camera is beyond the four that the free app shows.
 - With Lock Camdwell on, no picture is kept, so the widget only opens the camera.
+- **On a Mac:** right-click the widget and choose **Edit "Camdwell"** to pick a camera. The picture is refreshed only while Camdwell is open.
+- **Camdwell is not in Edit Widgets on a Mac:** open Camdwell once after installing version 0.5.17 or later, then open Edit Widgets again.
 
 ## A camera will not float (picture in picture)
 
 - The button works once the camera is playing. If it says the camera cannot float yet, wait for the picture and try again.
 - With Lock Camdwell on, a camera does not float by itself when you leave; use the button.
-- It needs version 1.0.20 or later.
+- On iPhone and iPad it needs version 1.0.20 or later.
+- **On a Mac:** a camera that allows only a few viewers may refuse the second connection the floating window needs.
+- **On the web page:** the Float button shows only in a browser that has a floating window of its own.
 
 ## Camdwell Plus shows as locked
 
