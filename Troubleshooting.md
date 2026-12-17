@@ -15,17 +15,13 @@ Use the login of the camera itself, not of a phone app or cloud account. Many ca
 
 ## "This camera has no room for another viewer"
 
-Some cameras serve only two to four viewers at once, counting every app and recorder watching them. When a camera
-is full it refuses the next viewer, and Camdwell says so.
+Some cameras serve only two to four viewers at once, counting every app and recorder watching them. When a camera is full it refuses the next viewer, and Camdwell says so.
 
-- On the Mac, the large view keeps showing the wall's picture and its sound, and says "Camera is full". Snapshot
-  still works.
+- On the Mac, the large view keeps showing the wall's picture and its sound, and says "Camera is full". Snapshot still works.
 - On the iPhone and iPad, the wall tile gives its place to the large view and takes it back when you close it.
 - A camera may play in SD but refuse HD, because HD is a connection of its own.
 
-To make room, close another viewer, or let a Camdwell server watch the camera once and view through the server.
-Older versions of Camdwell did not tell the camera when they stopped watching, and some cameras held the place for
-a while. If a camera stays full after you update, restart the camera once.
+To make room, close another viewer, or let a Camdwell server watch the camera once and view through the server. Older versions of Camdwell did not tell the camera when they stopped watching, and some cameras held the place for a while. If a camera stays full after you update, restart the camera once.
 
 ## A tile takes a long time to show
 
@@ -40,8 +36,14 @@ Blocks when something moves mean the bit rate limit is too low. Stutter usually 
 ## No sound
 
 - Sound must be switched on in the camera's own settings, as G.711 or AAC.
-- In look-back through a recorder, there is sound only if the recorder kept it for that camera. The app says "This recording has no sound." when it did not.
+- When looking back through a recorder, there is sound only if the recorder kept it for that camera. The app says "This recording has no sound." when it did not.
 - The web page shows no Enhance button for a camera that sends AAC sound. The sound still plays.
+
+## The server will not take my password
+
+After five wrong passwords the server shuts out sign-ins for five minutes, so wait before trying again. The apps do not try a refused password again by themselves. If the server was taken back to version 0.5.6 or older after running 0.5.7, see "Going back to an older version" in [[Installing]].
+
+If the page says "This server accepts requests only through its configured HTTPS proxy", the server has been set to accept HTTPS only: open it at its web address, not at `http://<that machine>:8719`. See [[Away from home]].
 
 ## The server will not record to my disk
 

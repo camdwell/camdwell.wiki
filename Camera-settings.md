@@ -32,7 +32,7 @@ Video is sent as an occasional complete picture (an I-frame, or key frame) follo
 It matters because nothing can be shown until a complete picture arrives:
 
 - **Start-up delay.** With 20 frames a second and an interval of 20, a tile waits at most one second. With an interval of 250, it can wait over twelve.
-- **Look-back.** You can only jump to a complete picture, and recordings are cut at them. Short intervals make the timeline precise.
+- **Looking back.** You can only jump to a complete picture, and recordings are cut at them. Short intervals make the timeline precise.
 - **Recovery.** After a network hiccup the picture stays broken until the next complete picture.
 
 Set the interval equal to the frame rate (one complete picture a second). Twice the frame rate is fine if disk space is tight. Shorter than that wastes space for little gain.

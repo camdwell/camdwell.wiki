@@ -12,8 +12,7 @@ One megabit a second, kept for a whole day, is **10.8 GB**. So:
 
 If you record only part of the day, multiply by hours ÷ 24. Then add a tenth: Camdwell deletes its oldest video first and never fills a disk to the last byte, and a formatted disk holds about 7% less than its label says.
 
-**Worked example.** Six cameras at 2 Mbit/s, kept 14 days:
-2 × 10.8 × 6 × 14 = 1,814 GB, plus a tenth ≈ 2,000 GB. A 2 TB disk is just too small once formatted; buy 4 TB.
+**Worked example.** Six cameras at 2 Mbit/s, kept 14 days: 2 × 10.8 × 6 × 14 = 1,814 GB, plus a tenth ≈ 2,000 GB. A 2 TB disk is just too small once formatted; buy 4 TB.
 
 ## Step 1: find the bit rate
 
@@ -79,6 +78,6 @@ The sum behind it: **days = disk (TB) × 1,000 × 0.9 ÷ (total Mbit/s × 10.8)*
 - Buy a drive made for recording all day (sold as "surveillance" or "NAS" drives). Desktop drives and SMR drives cope badly with constant writing.
 - An SD card or a cheap USB stick wears out quickly under constant recording.
 - One disk is one point of failure. If the recordings matter, use two disks as a mirror, or copy the important moments elsewhere.
-- Sound adds about 0.07 Mbit/s or less per camera, small enough to ignore.
+- Sound adds about 0.06 Mbit/s or less per camera, small enough to ignore.
 
 The figures here are estimates. After Camdwell has recorded for a day, the size of that day's folder is the real answer.

@@ -26,7 +26,7 @@ Camdwell finds the cameras on your network and shows them all on one screen. It 
 | For | A Mac that is on when you want to watch | A small always-on machine, a NAS or a Proxmox container | Watching from your phone or tablet |
 | You use it through | The app | A web page, from any device on your network | The app |
 | Records | Yes | Yes | No (it plays what a server or recorder kept) |
-| Extras | Sound enhancer, monitor mode, a floating camera, a desktop widget, clips from a server | Full-quality recording, rules, built-in recognition, monitor mode and a floating camera on the web page | Sound enhancer, monitor mode, picture in picture, widgets, clips to Photos |
+| Extras | Sound enhancer, monitor mode, a floating camera, a desktop widget, clips from a server | Full-quality recording, rules, built-in recognition, monitor mode and a floating camera on the web page | Sound enhancer, monitor mode, picture in picture, widgets, clips to Photos, looking back through a recorder or your own server |
 | Needs | macOS 14 or later, Apple silicon | Debian 13 or Ubuntu 24.04, or Docker; 64-bit Intel/AMD | iOS or iPadOS 17 or later |
 
 They work alone or together. A common setup is the Linux server recording at home, with the phone app watching through it.

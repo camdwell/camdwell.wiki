@@ -18,7 +18,7 @@ For a screen left showing your cameras: a spare iPad on a charger, a Mac behind 
 
 **Mac** (from version 0.5.17): **Settings**, **Monitor**, **Monitor mode**.
 
-- Ten seconds after the pointer last moved, the toolbar and the timeline hide and the wall fills the window. Move the pointer over the window to bring them back.
+- 10 seconds after the pointer last moved, the toolbar and the timeline hide and the wall fills the window. Move the pointer over the window to bring them back.
 - The display stays on while the wall is in front and not covered by another window.
 - **Show the next wall** lets your walls take turns by themselves. It needs two or more walls, and a wall stays for at least 30 seconds after you touch the Mac.
 - **Dim at night** darkens the picture between **Dim from** and **Dim until**, to the **Brightness at night** you choose. The display's own brightness is left alone. Moving the pointer brings the full picture back for a minute.
@@ -74,8 +74,7 @@ Where a camera has a full-quality stream (HD) and a lighter one (SD), the large 
 
 ## Sound enhancer
 
-Camera microphones are small, far from whoever is speaking, and they hiss. With a camera open large and its sound
-on, **Enhance** cleans the sound up.
+Camera microphones are small, far from whoever is speaking, and they hiss. With a camera open large and its sound on, **Enhance** cleans the sound up.
 
 - Mac app: the Enhance button, or the E key. The sliders button beside it opens the amounts.
 - iPhone and iPad: the waveform button beside the speaker.
@@ -91,15 +90,11 @@ There are five amounts. Adjust them by ear while the camera plays:
 | Loudness | Brings quiet sound up, and holds loud sound back. |
 | Rumble Cut | Removes wind and low rumble. |
 
-One usual setting serves every camera. Move a slider while a camera is open and that camera gets amounts of its
-own. **Use the Usual** gives the camera back the usual amounts. **Make These the Usual** gives its amounts to every
-camera without its own.
+One usual setting serves every camera. Move a slider while a camera is open and that camera gets amounts of its own. **Use the Usual** gives the camera back the usual amounts. **Make These the Usual** gives its amounts to every camera without its own.
 
 The Enhance switch is each camera's own too: switching it on for one camera leaves the others as they were.
 
-The settings are kept on the device, or in the browser, where you made them. In the apps the sound is cleaned on
-your device. For the web page the server cleans it before sending. The web page can enhance cameras that send G.711
-sound, which is most of them. A camera that sends AAC sound plays in the page as the camera sent it.
+The settings are kept on the device, or in the browser, where you made them. In the apps the sound is cleaned on your device. For the web page the server cleans it before sending. The web page can enhance cameras that send G.711 sound, which is most of them. A camera that sends AAC sound plays in the page as the camera sent it.
 
 The enhancer starts switched off. It works on live and recorded sound.
 
@@ -122,16 +117,26 @@ The ordinary recording keeps the smaller stream that the wall shows. Full-qualit
 - In the web page: **Settings**, **Full-quality recording**. Type the folder's full path, choose **Use This Folder**, choose how many days to keep, then tick the cameras. Each camera can have days of its own.
 - The service must be allowed to write in the folder; see "Recording to another disk" in [[Installing]].
 - Each camera gets a folder for each day, with one file for every ten minutes.
-- Camdwell never takes the disk down to its last bytes. It keeps 5 GB free, or a twentieth of the disk if that is more, and deletes the oldest video first when the disk runs low.
+- Camdwell never takes the disk down to its last bytes. It keeps 5 GB free, or a twentieth of the disk if that is more (on a small disk, a quarter), and deletes the oldest video first when the disk runs low.
 - If a folder that was used before is not connected, Camdwell writes nothing and says so in Settings. It carries on by itself when the folder comes back.
 - A view-only camera that you tick here is still recorded in full quality.
 - The Mac app does not have full-quality recording.
 
 ## Looking back
 
-A timeline in the large view lets you go back to any moment. On the web page, a thin band under the timeline shows where footage exists, and the timeline reaches back to the oldest full-quality footage, even when the smaller recording is off. In the iPhone and iPad app, the **1 hour**, **6 hours** and **24 hours** buttons jump back and start playing.
+A timeline in the large view lets you go back to any moment. On the web page, a thin band under the timeline shows where footage exists, and the timeline reaches back to the oldest full-quality footage, even when the smaller recording is off.
 
 Full-quality footage plays when you ask for it and when the smaller recording does not hold the moment.
+
+### On iPhone and iPad
+
+Open a camera large. When a recorder or your Camdwell server keeps its footage, the buttons under the picture look back.
+
+- **1 hour**, **6 hours** and **24 hours** jump back and start playing.
+- From version 1.0.21, the switch above the timeline sets how much time it shows: **Overview**, **5 min** or **1 min**. Changing it does not move the playback.
+- The skip buttons move back or forward by an amount that suits the view: one minute and ten minutes in Overview, 10 seconds and one minute in 5 min, and 10 seconds in 1 min.
+- **Pick an Exact Time** opens a date and a time.
+- From version 1.0.21, when the direct connection to a recorder fails and a Camdwell server you have paired also keeps that camera, playback carries on through the server. See [[Away from home]] for pairing.
 
 ### Save clip
 

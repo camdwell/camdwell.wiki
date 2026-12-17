@@ -8,11 +8,15 @@ If your phone already has a private connection to your home network, set up outs
 
 ## Through the Camdwell server
 
-1. Run the [Linux server](Installing) at home.
+1. Run the Linux server at home: see [[Installing]].
 2. Give it a web address of your own, for example with your own domain and a Cloudflare tunnel. Use HTTPS.
-3. In the iPhone or iPad app: **Settings, Camdwell Server**, then the address and the server's password.
+3. In the iPhone or iPad app: **Settings**, **Camdwell Server**. Type the address you open the server's page at, and the password you sign in to that page with. This is called pairing the app with the server.
 
-The server's cameras appear on walls named **Remote**, with live video, sound, look-back and turn and zoom, from anywhere the address can be reached.
+The server's cameras appear on walls named **Remote**, with live video, sound, looking back and turn and zoom, from anywhere the address can be reached.
+
+The password is kept in the device's Keychain. A wrong password is not tried again by itself: the server shuts out sign-ins for five minutes after five wrong ones.
+
+A paired server does more than remote viewing. The app can look back through what the server recorded, and from version 1.0.21, when the direct connection to a recorder fails and the server also keeps that camera, playback carries on through the server.
 
 ### Cloudflare Access
 
@@ -33,9 +37,21 @@ Add (with your proxy's address; `127.0.0.1` if it runs on the same machine):
 Environment=CAMDWELL_TRUSTED_PROXIES=192.168.1.20
 ```
 
-Then `sudo systemctl restart camdwell`. The proxy must add `X-Forwarded-For`. A Cloudflare tunnel does; nginx does with `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`. Name only a proxy you run: the server believes what it says about who is asking.
+Then `sudo systemctl restart camdwell`. The proxy must set `X-Forwarded-For` itself, replacing whatever the visitor sent. A Cloudflare tunnel does; nginx does with `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`. Name only a proxy you run: the server believes what it says about who is asking.
 
-A browser where you have signed in with the owner's password before is remembered (the Mac and iPhone apps too, from their next builds). It has a sign-in lane of its own, so strangers guessing passwords, even from the same address, can neither lock it out nor slow it down. Changing the password forgets every remembered device.
+### Accept HTTPS only
+
+The server does not provide HTTPS itself; the tunnel or proxy in front of it does. Once that works, add one more line to the same file:
+
+```ini
+Environment=CAMDWELL_REQUIRE_HTTPS=1
+```
+
+and restart the service. The server then refuses every request that does not come from the proxy you named, with `X-Forwarded-Proto: https` set by that proxy. Opening `http://<that machine>:8719` directly, even at home, stops working while this is on: use the web address instead.
+
+### Remembered devices
+
+A browser where you have signed in with the owner's password before is remembered (the Mac app from 0.5.13 and the iPhone and iPad app from 1.0.15 do this too). It has a sign-in lane of its own, so strangers guessing passwords, even from the same address, can neither lock it out nor slow it down. Changing the password forgets every remembered device.
 
 ### Keep it safe
 
