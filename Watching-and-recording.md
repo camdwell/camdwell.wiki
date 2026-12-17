@@ -138,6 +138,14 @@ Open a camera large. When a recorder or your Camdwell server keeps its footage, 
 - **Pick an Exact Time** opens a date and a time.
 - From version 1.0.21, when the direct connection to a recorder fails and a Camdwell server you have paired also keeps that camera, playback carries on through the server. See [[Away from home]] for pairing.
 
+From version 1.0.23:
+
+- A recording kept by a Camdwell server can play slower or faster, from a quarter of the speed up to four times. Choose the speed from the menu beside the pause button. Sound plays at normal speed only.
+- With such a recording, the two step buttons move back or forward one picture at a time. Hold a button to keep stepping.
+- Footage that a recorder plays does not have the speeds or single pictures.
+- **Recent Events**, in the wall menu at the top of the screen, lists the movement your Camdwell server recorded in the last three days, each with a picture. Filter by camera, and tap an event to look back at that moment.
+- Cameras stop playing when the device locks, including a camera in picture in picture.
+
 ### In the Mac app
 
 Open a camera large. When a recorder or your Camdwell server keeps its footage, a strip under the picture looks back. Click or drag it to a moment; it is brighter where there is a recording.
