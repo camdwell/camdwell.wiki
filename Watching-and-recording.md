@@ -138,6 +138,23 @@ Open a camera large. When a recorder or your Camdwell server keeps its footage, 
 - **Pick an Exact Time** opens a date and a time.
 - From version 1.0.21, when the direct connection to a recorder fails and a Camdwell server you have paired also keeps that camera, playback carries on through the server. See [[Away from home]] for pairing.
 
+### In the Mac app
+
+Open a camera large. When a recorder or your Camdwell server keeps its footage, a strip under the picture looks back. Click or drag it to a moment; it is brighter where there is a recording.
+
+- **1 Hour**, **6 Hours** and **24 Hours** show that much time on the strip and play from near its start. **Go to…** opens a date and a time. **Live** goes back to the live picture.
+
+From version 0.5.19, while a recording plays:
+
+- **Overview**, **5 min** and **1 min** set how much time the strip shows. Changing it does not move the picture.
+- The skip buttons suit the view: one minute and ten minutes in Overview, 10 seconds and one minute in 5 min, and 10 seconds in 1 min.
+- The pause button, or the space bar, holds the recording at the picture on screen. Press it again to play on.
+- A recording kept by a Camdwell server can play slower or faster, from a quarter of the speed up to four times. Sound plays at normal speed only.
+- With such a recording, the two step buttons, or the `,` and `.` keys, move back or forward one picture at a time. Hold a button to keep stepping.
+- Footage that a recorder plays has pause and the timeline views, but not the speeds or single pictures.
+- When the direct connection to a recorder fails and a Camdwell server you have paired also keeps that camera, playback carries on through the server. The server's address must begin with https. Pair it in **Settings**, **Camdwell Server**.
+- A recording is paused when the screen locks or the Mac goes to sleep. Live pictures and recording carry on.
+
 ### Save clip
 
 On the web page, while you look back, **Save clip** gives you up to an hour of full-quality footage as one MP4 file, with the pictures and sound as they were recorded. Choose a camera and a length of 1, 5 or 15 minutes, counted from the time shown. The button appears only when some camera has full-quality footage, and it is hidden on narrow screens.
@@ -149,6 +166,8 @@ In the Mac app, from version 0.5.17: while you look back at a camera that a Camd
 ## Movement and events
 
 Each camera is checked about once a second. The moments something moved are marked on the timeline and listed under Events with a picture, so you do not have to search the recording. On Linux this needs FFmpeg, which the installer adds.
+
+In the Mac app, from version 0.5.19, the **Events** window also lists what a paired Camdwell server kept in the last three days, with its pictures, beside the movement the Mac noticed itself. Click an event to watch it.
 
 ## People, vehicles, cats and dogs
 

@@ -10,13 +10,13 @@ If your phone already has a private connection to your home network, set up outs
 
 1. Run the Linux server at home: see [[Installing]].
 2. Give it a web address of your own, for example with your own domain and a Cloudflare tunnel. Use HTTPS.
-3. In the iPhone or iPad app: **Settings**, **Camdwell Server**. Type the address you open the server's page at, and the password you sign in to that page with. This is called pairing the app with the server.
+3. In the iPhone or iPad app, or the Mac app: **Settings**, **Camdwell Server**. Type the address you open the server's page at, and the password you sign in to that page with. This is called pairing the app with the server.
 
 The server's cameras appear on walls named **Remote**, with live video, sound, looking back and turn and zoom, from anywhere the address can be reached.
 
 The password is kept in the device's Keychain. A wrong password is not tried again by itself: the server shuts out sign-ins for five minutes after five wrong ones.
 
-A paired server does more than remote viewing. The app can look back through what the server recorded, and from version 1.0.21, when the direct connection to a recorder fails and the server also keeps that camera, playback carries on through the server.
+A paired server does more than remote viewing. The app can look back through what the server recorded, and from version 1.0.21, when the direct connection to a recorder fails and the server also keeps that camera, playback carries on through the server. The Mac app does the same from version 0.5.19.
 
 ### Cloudflare Access
 

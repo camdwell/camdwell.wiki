@@ -12,7 +12,7 @@ The file is named `Camdwell-<version>.dmg`.
 
 Needs macOS 14 or later on Apple silicon.
 
-Version 0.5.17 adds monitor mode, a floating camera, a widget and saving a clip while looking back. They are described in [[Watching and recording]].
+Version 0.5.19 adds closer views of the timeline, pause, slower and faster playback and single pictures while looking back, and a paired server's events in the Events window. Version 0.5.17 added monitor mode, a floating camera, a widget and saving a clip while looking back. They are described in [[Watching and recording]].
 
 ## Linux
 
