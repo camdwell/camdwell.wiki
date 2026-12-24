@@ -133,8 +133,8 @@ Full-quality footage plays when you ask for it and when the smaller recording do
 Open a camera large. When a recorder or your Camdwell server keeps its footage, the buttons under the picture look back.
 
 - **1 hour**, **6 hours** and **24 hours** jump back and start playing.
-- From version 1.0.21, the switch above the timeline sets how much time it shows: **Overview**, **5 min** or **1 min**. Changing it does not move the playback.
-- The skip buttons move back or forward by an amount that suits the view: one minute and ten minutes in Overview, 10 seconds and one minute in 5 min, and 10 seconds in 1 min.
+- From version 1.0.21, the switch above the timeline sets how much time it shows: **Overview**, **5 min** or **1 min**. Changing it does not move the playback. Version 1.0.26 adds **10 min**, and draws the closer views larger with the times written under them.
+- The skip buttons move back or forward by an amount that suits the view: one minute and ten minutes in Overview, 10 seconds and one minute in 10 min and 5 min, and 10 seconds in 1 min.
 - **Pick an Exact Time** opens a date and a time.
 - From version 1.0.21, when the direct connection to a recorder fails and a Camdwell server you have paired also keeps that camera, playback carries on through the server. See [[Away from home]] for pairing.
 
@@ -154,8 +154,8 @@ Open a camera large. When a recorder or your Camdwell server keeps its footage, 
 
 From version 0.5.19, while a recording plays:
 
-- **Overview**, **5 min** and **1 min** set how much time the strip shows. Changing it does not move the picture.
-- The skip buttons suit the view: one minute and ten minutes in Overview, 10 seconds and one minute in 5 min, and 10 seconds in 1 min.
+- **Overview**, **5 min** and **1 min** set how much time the strip shows. Changing it does not move the picture. Version 0.5.25 adds **10 min**, and draws the closer views larger with the times written underneath.
+- The skip buttons suit the view: one minute and ten minutes in Overview, 10 seconds and one minute in 10 min and 5 min, and 10 seconds in 1 min.
 - The pause button, or the space bar, holds the recording at the picture on screen. Press it again to play on.
 - A recording kept by a Camdwell server can play slower or faster, from a quarter of the speed up to four times. Sound plays at normal speed only.
 - With such a recording, the two step buttons, or the `,` and `.` keys, move back or forward one picture at a time. Hold a button to keep stepping.
@@ -170,6 +170,15 @@ On the web page, while you look back, **Save clip** gives you up to an hour of f
 On iPhone and iPad, from version 1.0.20: while you look back, touch **Start Here** at the moment the clip should begin and **End Here** where it should stop, then **Save Clip**. The clip goes to Photos, and **Share the Clip** sends it elsewhere. A Camdwell server hands over its full-quality recording in moments, up to an hour. Footage from a recorder is saved as it plays, up to ten minutes; leave the camera open until it is done.
 
 In the Mac app, from version 0.5.17: while you look back at a camera that a Camdwell server records in full quality, click **Start Here** at the moment the clip should begin and **End Here** where it should stop, then **Save Clip…** and choose where the MP4 file goes. A clip can be up to an hour long. Footage that a recorder keeps cannot be saved from the Mac app yet.
+
+On iPhone and iPad from version 1.0.26, and in the Mac app from version 0.5.25, there is a quicker way:
+
+1. Look back to the moment the clip should start.
+2. Choose a length: **30 s**, **1 min**, **2 min**, **5 min** or **10 min**. The clip starts at the moment on screen.
+3. If an end is not quite right, drag its yellow handle under the timeline. The picture goes to that moment when you let go.
+4. Choose **Save Clip**.
+
+While a clip is marked, the closer views of the timeline stand still, so the handles stay where you put them. The clip's start and end times are buttons that take you to that moment. **Clear** takes the marks away.
 
 ## Movement and events
 

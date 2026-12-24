@@ -12,7 +12,7 @@ The file is named `Camdwell-<version>.dmg`.
 
 Needs macOS 14 or later on Apple silicon.
 
-Version 0.5.19 adds closer views of the timeline, pause, slower and faster playback and single pictures while looking back, and a paired server's events in the Events window. Version 0.5.17 added monitor mode, a floating camera, a widget and saving a clip while looking back. They are described in [[Watching and recording]].
+Version 0.5.25 adds clip lengths in one click, handles that move the ends of a clip, and a ten-minute view of the timeline. Version 0.5.19 added closer views of the timeline, pause, slower and faster playback and single pictures while looking back, and a paired server's events in the Events window. Version 0.5.17 added monitor mode, a floating camera, a widget and saving a clip while looking back. They are described in [[Watching and recording]].
 
 ## Linux
 
@@ -108,6 +108,6 @@ Test versions are offered in a public beta, through Apple's TestFlight. The beta
 
 Needs iOS or iPadOS 17 or later. It is free for up to four cameras; Camdwell Plus is a single purchase that shows as many as you have. The first time it runs, allow it to find devices on your local network.
 
-Version 1.0.23 adds playback speeds and single-picture steps for recordings kept by a Camdwell server, a Recent Events screen, and cameras that stop playing when the device locks. Version 1.0.21 added one-minute and five-minute views of the timeline, 10-second skips, and playback that carries on through your paired Camdwell server if the connection to a recorder fails. Version 1.0.20 added monitor mode, picture in picture, widgets and saving a clip while looking back. They are described in [[Watching and recording]].
+Version 1.0.26 adds clip lengths in one touch, handles that move the ends of a clip, and a ten-minute view of the timeline. Version 1.0.23 added playback speeds and single-picture steps for recordings kept by a Camdwell server, a Recent Events screen, and cameras that stop playing when the device locks. Version 1.0.21 added one-minute and five-minute views of the timeline, 10-second skips, and playback that carries on through your paired Camdwell server if the connection to a recorder fails. Version 1.0.20 added monitor mode, picture in picture, widgets and saving a clip while looking back. They are described in [[Watching and recording]].
 
 Next: [[Adding cameras]]
